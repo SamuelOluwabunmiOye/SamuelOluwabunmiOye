@@ -22,5 +22,24 @@ Slow pages cost you shoppers and sales. I find what's slowing your Shopify theme
 ## Tools
 Shopify · Liquid · Lighthouse · PageSpeed Insights · Chrome DevTools
 
+## Shopify guides and templates
+
+**Speed**
+- [Speed optimization checklist](https://github.com/SamuelOluwabunmiOye/shopify-speed-optimization-checklist)
+- [Core Web Vitals fixes](https://github.com/SamuelOluwabunmiOye/shopify-core-web-vitals-fixes)
+- [Core Web Vitals audit template](https://github.com/SamuelOluwabunmiOye/core-web-vitals-audit-template)
+- [App and script audit guide](https://github.com/SamuelOluwabunmiOye/shopify-app-script-audit-guide)
+- [Image optimization guide](https://github.com/SamuelOluwabunmiOye/shopify-image-optimization-guide)
+- [Lighthouse vs PageSpeed Insights](https://github.com/SamuelOluwabunmiOye/lighthouse-vs-pagespeed-insights-shopify)
+- [Liquid speed snippets](https://github.com/SamuelOluwabunmiOye/shopify-liquid-speed-snippets)
+
+**Development**
+- [Theme bug fixes](https://github.com/SamuelOluwabunmiOye/shopify-theme-bug-fixes)
+- [Custom sections examples](https://github.com/SamuelOluwabunmiOye/shopify-custom-sections-examples)
+- [Theme safe workflow](https://github.com/SamuelOluwabunmiOye/shopify-theme-safe-workflow)
+
+**Design**
+- [Conversion quick fixes](https://github.com/SamuelOluwabunmiOye/shopify-conversion-quick-fixes)
+
 ## Let's work together
 Want a faster store? [Message me on Upwork](https://www.upwork.com/freelancers/~0146d6116bf5ce755f) and send your store link.
